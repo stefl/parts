@@ -36,9 +36,9 @@
     "vitest": "^4.1.11"
   },
   "engines": {
-    "bun": ">=1.4.4"
+    "bun": ">=1.4.5"
   },
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "//trustedDependencies": "Empty on purpose, and keep the key: deleting it turns bun's default trust list back on.",
   "trustedDependencies": []
 }
